@@ -1,0 +1,55 @@
+/* تنسيق محتوى السلة */
+.cartContainer {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 15px !important;
+  max-width: 320px !important;
+  margin: 20px auto;
+}
+
+/* تنسيق قائمة المنتجات */
+.cartContainer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* تنسيق كل منتج */
+.cartContainer li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  transition: background 0.3s;
+}
+
+.cartContainerli:hover {
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+/* تنسيق الصورة */
+.cartContainer img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* تنسيق النص */
+.cartContainer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.cartContainer p:first-of-type {
+  font-weight: 600;
+  color: #333;
+}
+
+.cartContainer p:last-of-type {
+  color: #2ecc71;
+  font-weight: 600;
+}
